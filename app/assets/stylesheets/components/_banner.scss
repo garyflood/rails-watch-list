@@ -1,0 +1,15 @@
+.banner-movies {
+  width: 100%;
+  height: 40ch;
+  background-image: url('/assets/cinema.avif');
+  display: flex;
+  align-items: center;        /* Vertical centering */
+  justify-content: center;     /* Optional: horizontal centering */
+  background-size: cover;
+}
+
+.banner-movies h1 {
+  color: white;
+  text-align: center;          /* For multi-line text */
+  margin: 0;                   /* Remove default margins */
+}
